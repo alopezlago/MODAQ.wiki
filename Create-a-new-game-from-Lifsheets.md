@@ -3,6 +3,7 @@ Before creating a new game with Lifsheets, you should make sure that you have se
 1. Click on "+ New game" in the menu at the top of the page. The New Game dialog should pop up.
 2. Select the Lifsheets pivot at the top of the dialog.
 3. Copy the URL of the control sheet, and click Load.
+    * If you haven't signed in to Google or approved the reader application before, you will need to sign in and approve the application.
 4. Once the rosters are loaded, pick the two teams you want to read for.
     * When you pick a team, you can choose which players are starting through the "Starter" checkbox.
 5. Click on the "Choose file" button to load a packet
