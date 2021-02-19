@@ -8,7 +8,7 @@
 * **Gameplay**
     * [[Scoring tossups]]
     * [[Scoring bonuses]]
-    * [[Substitutions]]
     * [[Protests]]
+    * [[Substitutions]]
     * [[Throwing out questions]]
     * [[Exporting results]]
