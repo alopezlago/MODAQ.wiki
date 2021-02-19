@@ -10,6 +10,8 @@
 3. Choose the team and fill in the player's name
 4. Click OK. They are now added in, and they can be scored for the current question.
 
+Note: If you are using Lifsheets, adding players can be dangerous, since the application will not add the player to the rosters sheet. You may have errors when generating reports from your scoresheet.
+
 ### Removing players
 1. Click on the Actions... menu button in the top menu
 2. Hover over Substitute/Remove
