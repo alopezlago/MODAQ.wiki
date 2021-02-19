@@ -14,6 +14,10 @@ If you wish to undo your action, you can do one of the following:
 * Click on the same word, and click on the same judgment (Correct/Wrong). It will clear that player's buzz.
 * Click on the same word, and click on the other judgment (Wrong for Correct, and vice versa). It will switch to that judgment.
 
+### Dead tossup
+
+If the tossup goes dead, click on the "Next" button to go to the next question.
+
 ### Notes
 
 Correct buzzes will have a green-blue background, while incorrect buzzes will have a red background. If two players buzz in on the same word, the background will be gray, and the word will be double underlined.
