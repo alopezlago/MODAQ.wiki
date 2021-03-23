@@ -11,3 +11,5 @@ Before creating a new game with UCSD Sheets, you should make sure that you have 
         * Word documents are sent to a parsing service. If the service is unable to read the file, an error message will appear. If it couldn't parse the file, it will explain why and tell the user where in the packet the issue is.
         * JSON files should come from parsing a Microsoft Word document with [Yet Another Packet Parser](https://github.com/alopezlago/YetAnotherPacketParser).
 6. Click Start. If there are issues with the game (same teams chosen), the dialog will not close.
+
+Note: The number of tossups heard will be based on the number of questions in the packet. Exports to UCSD Sheets should manually correct the TUH columns for now.
