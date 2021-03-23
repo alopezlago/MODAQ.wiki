@@ -7,6 +7,8 @@ To score a tossup:
     * If the player buzzed in after the question was over, click on the block (■).
 2. Find the player and hover over their name. Players are grouped by team.
 3. Click on "Correct" or "Wrong".
+    * The reader will figure out how many points the buzz is worth. If a correct buzz is before a power mark, it'll be given 15 points. If a wrong buzz is at the end of the question, it'll be given 0 points, even if it's the first buzz.
+    * The reader currently only recognizes `(*)` as a power mark, and it only supports 15-point powers.
 
 ### Undo scoring
 
