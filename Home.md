@@ -7,6 +7,7 @@
     * [[Create a new game from Lifsheets]]
     * [[Create a new game from TJ Sheets]]
     * [[Create a new game from UCSD Sheets]]
+    * [[Change the game format]]
 * **Gameplay**
     * [[Scoring tossups]]
     * [[Scoring bonuses]]
