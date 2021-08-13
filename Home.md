@@ -16,3 +16,4 @@
     * [[Throwing out questions]]
     * [[Add extra questions to the current packet]]
     * [[Exporting results]]
+    * [[Keyboard Shortcuts]]
