@@ -4,7 +4,6 @@
 
 * **Create a new game**
     * [[Create a new game manually]]
-    * [[Create a new game from Lifsheets]]
     * [[Create a new game from TJ Sheets]]
     * [[Create a new game from UCSD Sheets]]
     * [[Change the game format]]
