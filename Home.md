@@ -6,6 +6,7 @@
     * [[Create a new game manually]]
     * [[Create a new game from TJ Sheets]]
     * [[Create a new game from UCSD Sheets]]
+    * [[Create a new game from a QBJ Registration file]]
     * [[Change the game format]]
 * **Gameplay**
     * [[Scoring tossups]]
