@@ -1,4 +1,5 @@
 * `B` or `P`: Previous question
+* `E`: Open buzz menu at the end of the question
 * `N`: Next question
 * `1`, `2`, `3`, `4`, `5`: Toggle that bonus part's checkbox. For example, pressing `2` will toggle the correctness of the second bonus.
 
