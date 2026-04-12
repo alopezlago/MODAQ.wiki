@@ -19,4 +19,5 @@
     * [[Keyboard Shortcuts]]
 
 ## Development
-    * [[Codebase Overview]]
+
+* [[Codebase Overview]]
