@@ -1,23 +1,23 @@
-### Swapping players
-1. Click on the Actions... menu button in the top menu
-2. Hover over Substitute/Remove
-3. Hover over the player who is subbing out
-4. In the sub-menu that appears, click on the player who is subbing in
+# Substitutions
 
-### Adding players
-1. Click on the Actions... menu button in the top menu
-2. Click on Add Player...
-3. Choose the team and fill in the player's name
-4. Click OK. They are now added in, and they can be scored for the current question.
+## Swapping Players
 
-Note: If you are using Lifsheets, adding players can be dangerous, since the application will not add the player to the rosters sheet. You may have errors when generating reports from your scoresheet.
+1. Go to `Actions` > [Team Name] > [Player to sub out] > `Substitute` > [Player to sub in]
 
-### Removing players
-1. Click on the Actions... menu button in the top menu
-2. Hover over Substitute/Remove
-3. Hover over the player who is leaving
-4. In the sub-menu that appears, click on "Remove"
+## Adding Players
 
-### Undoing substitutions
+1. Go to `Actions` > `Add Player...`
+2. Select the team and enter the player's name.
+3. Click `OK`.
 
-You can undo substitutions by finding the event in the event viewer (to the right of the question viewer), and click on the red X next to it. These events will look like "Substitution (Team 1): Alice for Bob" or "New player (Team 1): Alice" or "Alice (Team 1) leaves".
+## Removing Players
+
+1. Go to `Actions` > [Team Name] > [Player to remove] > `Leave`
+
+## Undoing Substitutions
+
+Find the substitution event in the event log (right panel) and click the `X` next to it. Events appear as:
+
+- "Substitution (Team 1): Alice for Bob"
+- "New player (Team 1): Alice"
+- "Alice (Team 1) leaves"
