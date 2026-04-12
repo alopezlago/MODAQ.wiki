@@ -1,8 +1,10 @@
-As a reader, you may end up in a situation where you're still in overtime and have run out of questions. In this case, you can add extra questions to the current packet so you can continue reading and scoring the game. Here's how to do this:
+# Adding Extra Questions to the Current Packet
 
-1. Go to Actions | Add questions...
-2. Click on the Load... button. A file dialog will appear.
-    * This dialog will either accept a .docx packet, or a JSON packet produced by Yet Another Packet Parser.
-3. Click on the Load button
+If you run out of questions during overtime, you can add more questions to continue reading and scoring the game.
 
-The questions will now be loaded.
+1. Go to `Actions` > `Add questions...`
+2. Click `Load...` to select a file.
+   - Accepts .docx packets or JSON files from [Yet Another Packet Parser](https://github.com/alopezlago/YetAnotherPacketParser/).
+3. Click `Load` to add the questions.
+
+The new questions will be appended to the current packet.
