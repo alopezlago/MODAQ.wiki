@@ -1,13 +1,18 @@
-### Throw out tossups
+# Throwing Out Questions
 
-To throw out a tossup, click on the red X at the top-right of the tossup.
+## Throwing Out Tossups
 
-If there are no more tossups left, the application will tell you. The application currently doesn't support loading more questions, so the new questions must be read and scored separately.
+Click the `X` button at the top-right of the tossup question viewer.
 
-### Throw out bonuses
+If no more tossups remain, the application will notify you. Additional questions may be loaded by adding them to the packet, and they will appear at the end.
 
-To throw out a bonus, click on the red X at the top-right of the bonus.
+## Throwing Out Bonuses
 
-### Undoing thrown out questions
+Click the `X` button at the top-right of the bonus question viewer.
 
-To add the question back, find the event where the question was thrown out in the event viewer (to the right of the question viewer), and click on the red X next to it. These events will look like "Threw out tossup #1" or "Threw out bonus #1".
+> [!NOTE]
+> You cannot throw out a bonus if future bonuses have already been scored.
+
+## Restoring Thrown Out Questions
+
+To restore a question, find the throw-out event in the event log (right panel) and click the `X` next to it. Events appear as "Threw out tossup #1" or "Threw out bonus #1".
