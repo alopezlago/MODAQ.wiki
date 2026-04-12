@@ -1,21 +1,27 @@
-Players may protest an incorrect buzz or judgment of a bonus answer.
+# Protests
 
-### Protesting a tossup
+Players may protest incorrect judgments on buzzes or bonus answers.
 
-1. Click on the word the player buzzed on. The reader should have judged it as Wrong before.
-2. Find the player and highlight over it.
-3. Click on the "Protest" item below "Wrong"
-4. A dialog will appear. Fill in the answer and reason for the protest in the Reason text box.
-5. Click OK. The protest is now logged.
+## Protesting a Tossup Buzz
 
-### Protesting a bonus
+1. Click on the word where the player buzzed. The buzz should have been judged as wrong beforehand by the moderator.
+2. In the context menu, click on the player under their team section.
+3. Select `Protest` from the submenu (available under `Wrong`).
+4. In the dialog, enter the correct answer and reason for the protest.
+5. Click `OK` to log the protest.
 
-1. In the menu at the top, click on Actions... | Protest bonus
-2. A dialog will appear. Choose the bonus part the team is protesting, and provide the answer and reason for the protest in the Reason text box.
-3. Click OK. The protest is now logged.
+## Protesting a Bonus
 
-### Removing a protest
+1. Go to `Actions` > `Protest bonus`.
+2. In the dialog box, select the bonus part being protested .
+3. Enter the correct answer and reason.
+4. Click `OK` to log the protest.
 
-To remove a protest, find it's event in the event viewer (to the right of the question viewer), and click on the red X next to it.
+## Removing a Protest
 
-If it is a tossup protest, you can also click on the word the player buzzed in, find the player in the menu, and click on "Protest" again.
+- Find the protest event in the event log (right panel) and click the `X` next to it.
+- For tossup protests, you can also click the buzz word, select the player, and click `Protest` again to toggle it off.
+
+> [!NOTE]
+> Protests are recorded for export and review but do not affect scoring automatically.
+>
