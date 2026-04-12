@@ -1,27 +1,33 @@
-Once you have started a game, you should see the question viewer, event viewer, and scoreboard. The question viewer will show the current tossup and the bonus that will be read for that cycle if the tossup is converted.
+# Scoring Tossups
 
-### Scoring a buzz
+Once a game has started, you'll see the question viewer, event log, and scoreboard. The question viewer displays the current tossup and the corresponding bonus if the tossup is answered correctly.
 
-To score a tossup:
-1. Click on the word the player buzzed in on. A menu should appear.
-    * If the player buzzed in after the question was over, click on the block (■).
-2. Find the player and hover over their name. Players are grouped by team.
-3. Click on "Correct" or "Wrong".
-    * The reader will figure out how many points the buzz is worth. If a correct buzz is before a power mark, it'll be given 15 points. If a wrong buzz is at the end of the question, it'll be given 0 points, even if it's the first buzz.
-    * The reader currently only recognizes `(*)` as a power mark, and it only supports 15-point powers.
+## Scoring a Buzz
 
-### Undo scoring
+To score a tossup answer:
 
-If you wish to undo your action, you can do one of the following:
-* Click on the same word, and click on the same judgment (Correct/Wrong). It will clear that player's buzz.
-* Click on the same word, and click on the other judgment (Wrong for Correct, and vice versa). It will switch to that judgment.
+1. Click on the word where the player buzzed in. A context menu will appear.
+   - If the buzz occurred after the question ended, click on the block (■END■) at the end.
+2. In the menu, teams are listed as sections with players underneath.
+3. Hover over the buzzing player's name and click `Correct` or `Wrong`.
+   - The system automatically calculates points: 15 for a correct buzz before the power mark `(*)`, 10 after, or 0 for incorrect buzzes at the end.
 
-### Dead tossup
+> [!NOTE]
+> The mACF with powers format only supports `(*)` as the power mark and 15-point powers. To add other powermarks and power values (e.g. `(+)` for 20-point superpowers), see [the directions for changing the game format](Change-the-game-format.md).
 
-If the tossup goes dead, click on the "Next" button to go to the next question.
+## Undoing a Score
 
-### Notes
+To undo or change a judgment:
 
-Correct buzzes will have a green-blue background, while incorrect buzzes will have a red background. If two players buzz in on the same word, the background will be gray, and the word will be double underlined.
+- Click the same word again and select the same judgment (`Correct` or `Wrong`) to clear the buzz.
+- Or select the opposite judgment to switch it.
+- Or click on the X for the buzz event in the Event Viewer
 
-Incorrect buzzes cannot appear after a correct buzz, and there can only be one correct buzz. If a buzz is judged as correct, the application will clear all incorrect buzzes after it, and the application will clear the other correct buzz.
+## Dead Tossup
+
+If no one answers the tossup correctly:
+
+- Click the `Next` button to proceed to the next question.
+
+> [!NOTE]
+> Correct buzzes are highlighted in green-blue, incorrect in red. Multiple buzzes on the same word appear gray with double underline. Incorrect buzzes cannot follow a correct one, and only one correct buzz is allowed per question.
