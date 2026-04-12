@@ -1,12 +1,17 @@
-1. Click on "+ New game" in the menu at the top of the page
-    * The New Game dialog should pop up. "Manual" should already be selected.
-2. For each of the two teams
-    * Specify the team name. Team names must be unique
-    * Specify each player's name. Player names must be unique per team. Check the "Starter" checkbox if the player should start the game, and uncheck it if they are a substitute
-    * If you want to add a player, click on the + button at the bottom of the team entry section
-    * If you want to remove a player, click on the red X next to the "Starter" checkbox
-3. Click on the "Choose file" button to load a packet
-    * Packets must be either a Microsoft Word document (\*.docx) or a JSON file (\*.json).
-        * Word documents are sent to a parsing service. If the service is unable to read the file, an error message will appear. If it couldn't parse the file, it will explain why and tell the user where in the packet the issue is.
-        * JSON files should come from parsing a Microsoft Word document with [Yet Another Packet Parser](https://github.com/alopezlago/YetAnotherPacketParser).
-4. Click Start. If there are issues with the game (duplicate team names, player names, no packet loaded), the dialog will not close.
+# Creating a New Game Manually
+
+1. Click `New Game` in the menu bar at the top of the page.
+   - The New Game dialog will appear with "Manual" selected by default.
+2. For each team:
+   - Enter a unique team name.
+   - Add players by entering their names. Player names must be unique within the team.
+   - Check the "Starter" box if the player should start the game; uncheck for substitutes.
+   - To add more players, click the `+` button at the bottom of the team section.
+   - To remove a player, click the `X` next to their entry.
+   - You can move between players by pressing the up and down arrow keys.
+3. Load a packet:
+   - Click the `Load...` button to select a file.
+   - Supported formats: Microsoft Word documents (.docx) or JSON files (.json).
+     - Word documents are parsed using an online service. If parsing fails, an error message will indicate the issue.
+     - JSON files should be generated from [Yet Another Packet Parser](https://github.com/alopezlago/YetAnotherPacketParser).
+4. Click `Start` to begin the game. The dialog will remain open if there are issues (e.g., duplicate names or no packet loaded).
