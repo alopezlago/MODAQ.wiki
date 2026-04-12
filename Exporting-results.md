@@ -1,25 +1,27 @@
-There are a few options for exporting, which are all available from the Export... menu item
+# Exporting Results
 
-### Lifsheets/TJ Sheets/UCSD Sheets
+Export options are available under `Export`.
 
-1. Click on Export...|Export to Sheets
-2. A dialog will appear. Paste the URL to your scoresheet, and select the round number you are reading for
-    * Be *sure* that the round number is correct to make sure you don't overwrite an existing game. Protect the sheets of previous games if you want to prevent this possibility from happening.
-3. Click on Export.
-    * If you haven't signed in to Google or approved the reader application before, you will need to sign in and approve the application.
-4. The dialog will show your progress. It will write the values to the sheet, or explain why it couldn't do it.
+## Export to Sheets
 
-### Buzz points
+1. Go to `Export` > `Export to Sheets...`
+2. In the dialog box, paste the URL of your scoresheet and select the correct round number.
+   - Ensure the round number is accurate to avoid overwriting existing games.
+3. Click `Export`.
+   - Sign in to Google and approve the application if prompted.
+4. Monitor progress in the dialog.
 
-Click on Export...|Copy buzz points to copy all of the buzz points from the reader. You can now paste this in another application.
+> [!NOTE]
+> Supports TJ Sheets and UCSD Sheets.
 
-### JSON events
+## Export to JSON
 
-Click on Export...|Download events (JSON). Choose "Export events". It will download a JSON file with all of the events for the game. This should match what appears in the event viewer.
-
-### JSON game
-Click on Export...|Download events (JSON). Choose "Export events". It will download a JSON file with all of the events for the game, as well as the players and the packet. You should export this if you need a backup of the game. You shouldn't publish this file since it contains the questions in the packet.
-
-### QBJ match
-
-Click on Export...|Download events (JSON). Choose "Export QBJ". This will download a QBJ file that matches the Match schema from the QB Schema project.
+1. Go to `Export` > `Export to JSON...`
+2. Select the round number.
+3. Choose an export type:
+   - `Export QBJ`: Exports a QBJ file conforming to the QB Schema Match schema. QBJ files can be edited in a text editor.
+     - This file can also be used as a backup but requires the packet file too to restore the game.
+   - `Export game`: Exports a JSON file with packet, players, and events.
+     - This should be exported if a backup of the game is needed and you won't have access to the packet later.
+     - This file should not be published since it contains the questions in the packet.
+   - `Export events`: Exports a JSON file with game events only.
